@@ -1,6 +1,6 @@
 ﻿# Setia Cards
 
-[English demo](https://alfin.is-a.dev/setia-cards/?lang=en) · [Demo Indonesia](https://alfin.is-a.dev/setia-cards/)
+[English demo](https://recurring.web.id/?lang=en) · [Demo Indonesia](https://recurring.web.id/)
 
 Try a loyalty programme as a customer, cashier and business owner. Choose a coffee shop, laundry or barbershop. Stamp the card, redeem the reward and customize the next card. Each sample business has its own state.
 

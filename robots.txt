@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://recurring.web.id/sitemap.xml
